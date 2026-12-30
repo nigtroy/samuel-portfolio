@@ -113,7 +113,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // Form submission
 const contactForm = document.getElementById('contactForm');
-contactForm.addEventListener('submit', function (e) {
+contactForm?.addEventListener('submit', function (e) {
     e.preventDefault();
     const submitBtn = this.querySelector('.submit-btn');
     const originalText = submitBtn.textContent;
