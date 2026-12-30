@@ -429,18 +429,19 @@
       <!-- Project 2: Street View -->
       <div class="project-card">
         <div class="project-image-slider">
-          <img src="public/projects/streetview/Screenshot (71).png" alt="Street View Project" class="slider-image active">
-          <img src="public/projects/streetview/Screenshot (72).png" alt="Medical Project 2" class="slider-image">
-          <img src="public/projects/streetview/Screenshot (75).png" alt="Medical Project 3" class="slider-image">
-          <img src="public/projects/streetview/Screenshot (76).png" alt="Medical Project 3" class="slider-image">
+          <img src="public/projects/streetview/area-run.jpg" alt="The app checking Street View images across part of Las Vegas" class="slider-image active">
+          <img src="public/projects/streetview/results-map.jpg" alt="Map with pins where the app detected poles" class="slider-image">
+          <img src="public/projects/streetview/detection.jpg" alt="Utility pole outlined by the model" class="slider-image">
           <div class="slider-dots">
             <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
           </div>
         </div>
         <div class="project-content">
           <h3 class="project-title">Street View Object Detection</h3>
           <p class="project-description">
-            Engineered a Computer Vision pipeline using TensorFlow to identify utility assets in unstructured Google Street View environments. Optimized for deployment on AWS EC2, handling occlusion and varying lighting conditions.
+            Led a five-person team building an app that finds utility poles in Google Street View images. I trained the TensorFlow detection model on just 100 labelled photos, converted it to ONNX and deployed the app on AWS EC2.
           </p>
           <div class="project-tags">
             <span class="tag">TensorFlow</span>
@@ -448,7 +449,8 @@
             <span class="tag">AWS EC2</span>
           </div>
           <div class="project-actions">
-            <a href="#" class="btn btn-secondary"><span class="btn-icon">{ }</span> Code</a>
+            <a href="fibre-pole-detector.html" class="btn">Case study</a>
+            <a href="https://github.com/nigtroy/fibre-pole-detector" class="btn btn-secondary"><span class="btn-icon">{ }</span> Code</a>
           </div>
         </div>
       </div>
