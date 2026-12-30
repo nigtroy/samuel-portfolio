@@ -39,16 +39,11 @@
   --hero-gradient: radial-gradient(circle at 50% 50%, rgba(139, 47, 198, 0.08), transparent 60%);
   --card-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1);
   --accent-shadow: 0 10px 30px -10px rgba(139, 47, 198, 0.2);
-  --icon-filter: none; /* Keeps icons black */
+  --icon-filter: brightness(0); /* Icon files are white, so turn them black */
 }
 
 [data-theme="light"] .social-links svg {
   fill: #111111; 
-}
-
-/* This tells Footer Images to stop being white when theme="light" exists */
-[data-theme="light"] .footer-socials a img {
-  filter: none;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -501,7 +496,7 @@ footer.site {
   
   /* This uses the variable defined in :root */
   /* Dark Mode = brightness(0) invert(1) (White) */
-  /* Light Mode = none (Original/Black) */
+  /* Light Mode = brightness(0) (Black) */
   filter: var(--icon-filter); 
   
   transition: opacity 0.3s, transform 0.3s;
@@ -510,8 +505,6 @@ footer.site {
 .footer-socials a:hover img {
   opacity: 0.8;
   transform: translateY(-3px);
-  /* Optional: If you want them to turn blue on hover in footer too, un-comment below */
-  filter: none;
 }
 
 .footer-text {
