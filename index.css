@@ -104,6 +104,7 @@ nav.main {
 nav.main a { color: var(--muted); }
 nav.main a:hover { color: var(--accent); }
 
+.btn { display: inline-block; }
 .cta, .btn {
   background: var(--accent);
   color: white !important;
@@ -239,6 +240,7 @@ section { padding: 100px 0; position: relative; }
 .about-paragraph { max-width: 800px; margin: 0 auto 60px; text-align: center; color: var(--muted); font-size: 18px; }
 .about-paragraph strong { color: var(--ink); }
 .separator { display: none; }
+.explore-btn-container { text-align: center; margin-bottom: 50px; }
 
 .services-grid { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; }
 .service-item {
@@ -259,6 +261,9 @@ section { padding: 100px 0; position: relative; }
   margin-bottom: 20px; 
   transition: transform 0.3s;
 }
+
+/* The AWS lettering is dark, so lighten it in dark mode (the smile stays orange) */
+body:not([data-theme="light"]) img[src*="icons8-aws"] { filter: invert(1) hue-rotate(180deg); }
 
 .service-item h3 { color: var(--accent); font-size: 18px; margin-bottom: 15px; letter-spacing: 1px; }
 .service-item p { color: var(--muted); font-size: 14px; }
@@ -307,6 +312,9 @@ section { padding: 100px 0; position: relative; }
 .project-content { padding: 30px; }
 .project-title { color: var(--ink); margin-bottom: 15px; font-size: 22px; }
 .project-description { color: var(--muted); font-size: 15px; }
+.project-card .project-tags { margin-top: 16px; }
+.project-card .project-tags .tag { margin-bottom: 8px; }
+.project-card .project-actions { margin-top: 12px; }
 /* Updated Project Tags to match Experience Tags */
 .project-tags .tag {
   background: rgba(59, 130, 246, 0.1);
