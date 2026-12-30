@@ -131,7 +131,7 @@ if (contactForm) {
         // 2. Prepare the data
         const formData = new FormData(this);
 
-        // 3. Send to Formspree (Replace the URL below with YOUR unique Formspree URL)
+        // 3. Send to Formspree
         fetch("https://formspree.io/f/movglapv", {
             method: "POST",
             body: formData,
@@ -161,6 +161,7 @@ if (contactForm) {
         });
     });
 }
+
 // Scroll to top functionality
 document.querySelector('.footer-title').parentElement.style.cursor = 'pointer';
 document.querySelector('.footer-title').addEventListener('click', function () {
@@ -168,4 +169,62 @@ document.querySelector('.footer-title').addEventListener('click', function () {
         top: 0,
         behavior: 'smooth'
     });
+});
+
+
+// ... existing code ...
+
+// --- IMPROVED THEME TOGGLE FUNCTIONALITY (Desktop & Mobile) ---
+document.addEventListener('DOMContentLoaded', () => {
+    // Select ALL theme buttons (desktop + mobile)
+    const toggleBtns = document.querySelectorAll('.theme-toggle-btn, #theme-toggle');
+    
+    // 1. Check LocalStorage. If nothing, default to 'blue'
+    const savedTheme = localStorage.getItem('theme');
+    
+    if (savedTheme === 'light') {
+        document.body.setAttribute('data-theme', 'light');
+        updateAllIcons('light');
+    } else {
+        updateAllIcons('blue'); // Default
+    }
+
+    // 2. Attach Click Handlers to ALL buttons
+    toggleBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const currentTheme = document.body.getAttribute('data-theme');
+            
+            if (currentTheme === 'light') {
+                // Switch to Blue
+                document.body.removeAttribute('data-theme');
+                localStorage.setItem('theme', 'blue');
+                updateAllIcons('blue');
+            } else {
+                // Switch to Light
+                document.body.setAttribute('data-theme', 'light');
+                localStorage.setItem('theme', 'light');
+                updateAllIcons('light');
+            }
+        });
+    });
+
+    // Helper to update icons in ALL buttons at once
+    function updateAllIcons(theme) {
+        toggleBtns.forEach(btn => {
+            const sunIcon = btn.querySelector('.sun-icon');
+            const moonIcon = btn.querySelector('.moon-icon');
+            
+            if (theme === 'light') {
+                sunIcon.style.display = 'none';
+                moonIcon.style.display = 'block';
+                // Force moon color for visibility on light paper
+                moonIcon.style.stroke = '#111'; 
+            } else {
+                sunIcon.style.display = 'block';
+                // Force sun color for visibility on dark paper
+                sunIcon.style.stroke = '#fff'; 
+                moonIcon.style.display = 'none';
+            }
+        });
+    }
 });

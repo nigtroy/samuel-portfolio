@@ -24,6 +24,24 @@
         <a href="#experience">Experience</a> 
         <a href="#portfolio">Projects</a>
         <a href="#contact" class="cta">Contact me</a>
+
+        <button id="theme-toggle" aria-label="Switch Theme" style="background:none; border:none; cursor:pointer; padding: 5px; margin-left:10px; display:flex; align-items:center;">
+        <svg class="sun-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none; stroke: white;">
+        <circle cx="12" cy="12" r="5"></circle>
+        <line x1="12" y1="1" x2="12" y2="3"></line>
+        <line x1="12" y1="21" x2="12" y2="23"></line>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+        <line x1="1" y1="12" x2="3" y2="12"></line>
+        <line x1="21" y1="12" x2="23" y2="12"></line>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="moon-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:block; stroke: #94a3b8;">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+      
       </nav>
         <button class="menu-btn" aria-label="Open menu">
           <span></span>
@@ -36,8 +54,26 @@
     <div class="drawer-overlay"></div>
     <div class="drawer">
       <div class="drawer-header">
+        <button class="theme-toggle-btn mobile-toggle" aria-label="Switch Theme" style="background:none; border:none; cursor:pointer; padding: 5px; margin-right: 20px; display:flex; align-items:center;">
+          <svg class="sun-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none; stroke: var(--ink);">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:block; stroke: var(--muted);">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
         <button class="close-btn" aria-label="Close menu">&times;</button>
       </div>
+      
       <nav class="drawer-nav">
         <a href="#about">About me</a>
         <a href="#skills">Skills</a>
@@ -82,19 +118,18 @@
             <p>Specialized in<br>Autonomous Perception</p>
           </div>
         </div>
+      </div> <div class="mobile-hero-media">
+        <img class="profile-mobile" src="public/images/hero.png" alt="Samuel Gyimah Portrait">
+      </div>
 
-        <div class="mobile-hero-media">
-          <img class="profile-mobile" src="public/images/hero.png" alt="Samuel Gyimah Portrait">
-        </div>
-
-        <div class="mobile-overlay" aria-hidden="false">
-          <div class="overlay-content">
-            <div class="intro-small">Hi, I am</div>
-            <h1 class="name">Samuel N. Gyimah</h1>
-            <p class="tag">ML Engineer | Computer Vision Specialist</p>
-          </div>
+      <div class="mobile-overlay" aria-hidden="false">
+        <div class="overlay-content">
+          <div class="intro-small">Hi, I am</div>
+          <h1 class="name">Samuel N. Gyimah</h1>
+          <p class="tag">ML Engineer | Computer Vision Specialist</p>
         </div>
       </div>
+      
     </section>
 
     <!-- ABOUT ME SECTION -->
@@ -368,9 +403,9 @@
       <!-- Project 1: GCN -->
       <div class="project-card">
           <div class="project-image-slider">
-             <img src="public/projects/geo_gcn/rgb_composite.png" alt="GCN Project 1" class="slider-image active">
-            <img src="public/projects/geo_gcn/individual_bands.png" alt="GCN Project 2" class="slider-image">
-            <img src="public/projects/geo_gcn/land_cover_classes.png" alt="GCN Project 3" class="slider-image">
+            <img src="public/projects/geo_gcn/rgb_composite.png" alt="GCN Project" class="slider-image active">
+            <img src="public/projects/geo_gcn/individual_bands.png" alt="Medical Project 2" class="slider-image">
+            <img src="public/projects/geo_gcn/land_cover_classes.png" alt="Medical Project 3" class="slider-image">
             <div class="slider-dots">
               <span class="dot active"></span>
             </div>
@@ -394,18 +429,19 @@
       <!-- Project 2: Street View -->
       <div class="project-card">
         <div class="project-image-slider">
-          <img src="public/projects/streetview/Screenshot (71).png" alt="Street View Project 1" class="slider-image active">
-          <img src="public/projects/streetview/Screenshot (72).png" alt="Street View Project 2" class="slider-image">
-          <img src="public/projects/streetview/Screenshot (75).png" alt="Street View Project 3" class="slider-image">
-          <img src="public/projects/streetview/Screenshot (76).png" alt="Street View Project 4" class="slider-image">
+          <img src="public/projects/streetview/area-run.jpg" alt="The app checking Street View images across part of Las Vegas" class="slider-image active">
+          <img src="public/projects/streetview/results-map.jpg" alt="Map with pins where the app detected poles" class="slider-image">
+          <img src="public/projects/streetview/detection.jpg" alt="Utility pole outlined by the model" class="slider-image">
           <div class="slider-dots">
             <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
           </div>
         </div>
         <div class="project-content">
           <h3 class="project-title">Street View Object Detection</h3>
           <p class="project-description">
-            Engineered a Computer Vision pipeline using TensorFlow to identify utility assets in unstructured Google Street View environments. Optimized for the solution deployment on AWS EC2, handling occlusion and varying lighting conditions.
+            Led a five-person team building an app that finds utility poles in Google Street View images. I trained the TensorFlow detection model on just 100 labelled photos, converted it to ONNX and deployed the app on AWS EC2.
           </p>
           <div class="project-tags">
             <span class="tag">TensorFlow</span>
@@ -413,7 +449,8 @@
             <span class="tag">AWS EC2</span>
           </div>
           <div class="project-actions">
-            <a href="#" class="btn btn-secondary"><span class="btn-icon">{ }</span> Code</a>
+            <a href="fibre-pole-detector.html" class="btn">Case study</a>
+            <a href="https://github.com/nigtroy/fibre-pole-detector" class="btn btn-secondary"><span class="btn-icon">{ }</span> Code</a>
           </div>
         </div>
       </div>
