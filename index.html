@@ -395,7 +395,46 @@
     <div class="section-label">Featured Projects</div>
     <h2 class="section-title">Key Perception Projects</h2>
     <p class="section-description">
-      Applying Deep Learning and Engineering principles to solve problems in spatial analysis and object detection.
+      Object detection for autonomous driving, measured for accuracy, speed and performance at night.
+    </p>
+
+    <div class="projects-grid featured">
+
+      <!-- Perception project 1: AV object detection -->
+      <div class="project-card">
+        <div class="project-image-slider">
+          <img src="public/projects/av_detection/day_rcnn.jpg" alt="City junction by day with cars, signs and traffic lights outlined by Faster R-CNN" class="slider-image active">
+          <img src="public/projects/av_detection/night_yolo.jpg" alt="Night street with 6 objects outlined by YOLOv8-Small" class="slider-image">
+          <img src="public/projects/av_detection/night_rcnn.jpg" alt="The same night street with 31 objects outlined by Faster R-CNN" class="slider-image">
+          <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Object Detection for Self-Driving: Speed or Accuracy?</h3>
+          <p class="project-description">
+            Trained YOLOv8 and Faster R-CNN on the same 30,000 driving images and tested both on 10,000 more. YOLOv8 is about 4&times; faster and rarely wrong, but Faster R-CNN finds twice as many objects.
+          </p>
+          <div class="project-tags">
+            <span class="tag">PyTorch</span>
+            <span class="tag">YOLOv8</span>
+            <span class="tag">Faster R-CNN</span>
+            <span class="tag">BDD100K</span>
+          </div>
+          <div class="project-actions">
+            <a href="av-object-detection.html" class="btn">Case study</a>
+            <a href="https://github.com/nigtroy/object_detection_bdd_for_av" class="btn btn-secondary"><span class="btn-icon">{ }</span> Code</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 class="section-title other-projects-title" id="other-projects">Other Projects</h2>
+    <p class="section-description">
+      Earlier computer vision work, from satellite imagery to street-level photos.
     </p>
 
     <div class="projects-grid">

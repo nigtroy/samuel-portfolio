@@ -310,6 +310,14 @@ body:not([data-theme="light"]) img[src*="icons8-aws"] { filter: invert(1) hue-ro
 }
 .project-card:hover { border-color: var(--accent); transform: translateY(-8px); box-shadow: var(--accent-shadow); }
 .project-content { padding: 30px; }
+/* Wide card for the main projects: image beside text on larger screens */
+.projects-grid.featured { grid-template-columns: 1fr; }
+.other-projects-title { margin-top: 100px; }
+@media (min-width: 901px) {
+  .featured .project-card { display: grid; grid-template-columns: 11fr 9fr; }
+  .featured .project-image-slider { height: 100%; min-height: 360px; border-bottom: none; border-right: 1px solid var(--border); }
+  .featured .project-content { padding: 40px; align-self: center; }
+}
 .project-title { color: var(--ink); margin-bottom: 15px; font-size: 22px; }
 .project-description { color: var(--muted); font-size: 15px; }
 .project-card .project-tags { margin-top: 16px; }
